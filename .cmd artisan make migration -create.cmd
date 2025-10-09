@@ -2,9 +2,9 @@
 echo ^> running command php artisan make:migration create_^<query^>_table
 echo ^> The naming convention is ^<action^>_^<name^>_table ^:
 echo ^> 1^) Write name in plural snake_case
-echo ^> 2^) query is table name
+echo ^> 2^) ^query is table name
 echo ^> example: users not user
-echo ^> to set postgre^'s schema, use dot between schema name and table name
+echo ^> to ^set postgre^'s schema, use dot between schema name and table name
 echo ^> example^: schemaA^.sectors
 echo .
 echo .
@@ -29,6 +29,6 @@ goto :GENERATEPROJECT
 echo .
 echo .
 echo ^> command executed
-echo ^> press any key to exit
-pause
+echo ^> press any key to ^exit
+pause > nul
 EXIT /B 0

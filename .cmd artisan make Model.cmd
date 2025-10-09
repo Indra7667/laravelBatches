@@ -4,7 +4,8 @@ echo ^> The naming convention is ^:
 echo ^> 1^) Write name in PascalCase ^/ CapitalCase
 echo ^> 2^) Write name in singular case ^(no plural words^)
 echo ^> 3^) Don't add file extension ^( in this case^, php^)
-echo ^> 2^) use slash to note a folder ^( example Development^/App^)
+echo ^> 4^) use slash to note a folder ^( example Development^/App^)^
+echo ^> 5^) directories should be written in PluralPascalCase
 CALL:GENERATEPROJECT
 EXIT /B %ERRORLEVEL%
 
@@ -25,6 +26,6 @@ goto :GENERATEPROJECT
 echo .
 echo .
 echo ^> command executed
-echo ^> press any key to exit
-pause
+echo ^> press any key to ^exit
+pause > nul
 EXIT /B 0

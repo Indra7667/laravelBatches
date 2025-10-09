@@ -1,5 +1,5 @@
 @echo off
-echo ^> dev = development for testing
+echo ^> dev = development app
 echo ^> build = ready to use app
 
 CHOICE /c db /n /m "run as? [D]ev / [B]uild"

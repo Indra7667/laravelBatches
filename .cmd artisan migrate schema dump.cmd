@@ -26,5 +26,6 @@ goto :END
 echo .
 echo .
 echo ^> command executed
-echo ^> press any key to exit
-pause
+echo ^> press any key to ^exit
+pause > nul
+EXIT /B 0
