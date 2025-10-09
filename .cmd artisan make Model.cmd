@@ -1,0 +1,30 @@
+@echo off
+echo ^> running command php artisan make:model ^<name^>
+echo ^> The naming convention is ^:
+echo ^> 1^) Write name in PascalCase ^/ CapitalCase
+echo ^> 2^) Write name in singular case ^(no plural words^)
+echo ^> 3^) Don't add file extension ^( in this case^, php^)
+echo ^> 2^) use slash to note a folder ^( example Development^/App^)
+CALL:GENERATEPROJECT
+EXIT /B %ERRORLEVEL%
+
+:GENERATEPROJECT
+set /p query="name: "
+IF DEFINED query (
+php artisan make:model %query%
+goto :END
+) ELSE (
+goto :retry
+)
+
+:retry
+echo name cannot be empty
+goto :GENERATEPROJECT
+
+:END
+echo .
+echo .
+echo ^> command executed
+echo ^> press any key to exit
+pause
+EXIT /B 0
