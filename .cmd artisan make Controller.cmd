@@ -4,7 +4,7 @@ echo ^> The naming convention is ^:
 echo ^> 1^) Write name in PascalCase ^/ CapitalCase
 echo ^> 2^) Write name in singular case ^(no plural words^)
 echo ^> 3^) Don't add file extension ^( in this case^, php^)
-echo ^> 4^)use slash to note a folder ^( example Admin^/AdminController ^)
+echo ^> 4^) Use slash to note a folder ^( example Admin^/AdminController ^)
 echo .
 echo .
 CALL:GENERATEPROJECT
