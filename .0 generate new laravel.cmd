@@ -11,6 +11,6 @@ GOTO :CREATE
 set /p name="name : "
 IF [%name%] == [] GOTO :EMPTY
 laravel new %name%
-echo ^> command executed, press any key to exit
+echo ^> command executed, press any key to ^exit
 pause >nul
 exit /B
