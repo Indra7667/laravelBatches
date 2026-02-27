@@ -1,4 +1,8 @@
 @echo off
+echo ^> this command is not recommended
+echo ^> use Resource Controller instead
+echo .
+echo .
 echo ^> running command php artisan make:controller ModelController/^<name^>Controller ^-^-resource
 echo ^> The naming convention is ^:
 echo ^> 1^) Write name in PascalCase ^/ CapitalCase

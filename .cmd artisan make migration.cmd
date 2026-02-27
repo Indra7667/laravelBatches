@@ -1,10 +1,22 @@
 @echo off
 echo ^> running command php artisan make:migration ^<query^>_table
-echo ^> The naming convention is ^<action^>_^<name^>_table ^:
-echo ^> 1^) Write name in plural snake_case
-echo ^> 2^) Write name in ^<action^>_^<name^> ^format
-echo ^> example: create_users not user
+echo ^> The naming convention for the query is ^<action^>_^<tablename^>_table ^:
+echo ^> example^: update_neo_users_table
 echo .
+echo ^> to ^set postgre^'s schema, use dot between schema name and table name
+echo ^> example^: schemaA^.sectors
+echo .
+echo ^> eloquent convention for data tables are plural snake_case
+echo ^> example^: neo_users or roles
+echo .
+echo ^> eloquent convention for m^:m pivot tables are singular_singular
+echo ^> example ^: user_role or role_user
+echo ^> if you use eloquent convention, 
+echo ^> add ^use Illuminate^\Database^\Eloquent^\Relations^\Pivot
+echo ^> and ^extend the model to Pivot instead of Model
+echo .
+echo ^> unless you have specific reason, avoid prefixes
+echo ^> example ^: write users instead of tbl_users
 echo .
 CALL:GENERATEPROJECT
 EXIT /B %ERRORLEVEL%
