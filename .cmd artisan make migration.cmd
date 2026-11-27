@@ -1,15 +1,23 @@
 @echo off
-echo ^> running command php artisan make:migration ^<query^>_table
+echo ^> running command php artisan make:migration ^<query^>
 echo .
 timeout /t 1 /nobreak > nul
 
-echo ^> The naming convention for the query is ^<action^>_^<tablename^>_table ^:
+echo ^> The naming convention for the query is ^<action^>_^<objectname^>_^<object^> ^:
 echo ^| example^: update_neo_users_table
 echo .
 timeout /t 1 /nobreak > nul
 
 echo ^> to ^set postgre^'s schema, use dot after schema name followed by table name
 echo ^| example^: city^.sectors
+timeout /t 1 /nobreak > nul
+echo ^| that being said, laravel's stub auto detect will fail if you name the file that way
+timeout /t 1 /nobreak > nul
+echo ^| so you can either still name the file that way then write the file manually
+timeout /t 1 /nobreak > nul
+echo ^| or name the file using underscore before changing the underscore on the file
+timeout /t 1 /nobreak > nul
+echo ^| or name the file without schema before adding it on the file
 echo .
 timeout /t 1 /nobreak > nul
 
@@ -20,6 +28,7 @@ timeout /t 1 /nobreak > nul
 
 echo ^> eloquent convention for m^:m pivot tables are singular_singular
 echo ^| example ^: user_role or role_user
+timeout /t 1 /nobreak > nul
 echo ^| if you use eloquent convention,
 echo ^| add ^use Illuminate^\Database^\Eloquent^\Relations^\Pivot
 echo ^| and ^extend the model to Pivot instead of Model
@@ -39,8 +48,8 @@ CALL:END
 :GENERATEPROJECT
 set /p query="query: "
 IF DEFINED query (
-echo ^> running php artisan make:migration %query%_table
-php artisan make:migration %query%_table
+echo ^> running php artisan make:migration %query%
+php artisan make:migration %query%
 goto :REPEAT
 ) ELSE (
 goto :EMPTY
